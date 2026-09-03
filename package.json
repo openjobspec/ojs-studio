@@ -1,8 +1,16 @@
 {
   "name": "@openjobspec/studio",
   "version": "0.1.0",
-  "description": "OJS Replay Studio — visual job execution viewer, debugger, and replay engine",
+  "description": "Experimental OJS Replay Studio source prototype with trace-viewing UI components",
   "license": "Apache-2.0",
+  "homepage": "https://github.com/openjobspec/ojs-studio#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/openjobspec/ojs-studio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/openjobspec/ojs-studio/issues"
+  },
   "type": "module",
   "private": true,
   "scripts": {
